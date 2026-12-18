@@ -802,3 +802,25 @@ Searching for Bosch:
 
     Bosch Professional Drill
     House Belgium → Garage → Shel
+
+## Docker
+The full app can run in a docker container. We will add docker/docker-compose.yml to build/run the container
+
+## Documentation
+the docs/ directory is used to document certain concepts, architecture, overall flow of the app
+
+## Testing
+We will use tests/pytests for backend pytests
+We will use tests/UI for playwright UI tests
+We will have CI on github running all our tests before checkin
+I added scripts/run_tests.py which is just an example from another project. Adjust run_tests.py for our project running backend and ui tests
+
+## source code
+Source code goes in different modules under src/<module>
+
+## .venv environment
+We run our python under a .venv environment.
+.venv/bin/python run.py will start the app
+
+## README.md
+Add a description of the project to README.md. Give an overview of the high-level directories. Give commands how to run the app locally and in docker
