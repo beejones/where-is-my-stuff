@@ -1,0 +1,10 @@
+*.log
+*.lock
+package-lock.json
+.env*
+.coverage
+.coverage.*
+.venv/
+logs/
+__pycache__/
+out/
