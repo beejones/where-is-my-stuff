@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Tool cabinet illustration</title>
+  <rect width="320" height="200" rx="18" fill="#f2f0eb"/>
+  <rect x="98" y="26" width="124" height="146" rx="8" fill="#52616b"/>
+  <path d="M112 42h96v25h-96zm0 34h96v25h-96zm0 34h96v25h-96zm0 34h96v14h-96z" fill="#b9c3c4"/>
+  <path d="M151 53h18v4h-18zm0 34h18v4h-18zm0 34h18v4h-18z" fill="#52616b"/>
+  <text x="160" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#26343b">SYNTHETIC EXAMPLE</text>
+</svg>

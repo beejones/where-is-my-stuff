@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Battery pack illustration</title>
+  <rect width="320" height="200" rx="18" fill="#f1f2eb"/>
+  <path d="M87 71h146v90H87z" rx="10" fill="#4b8a64"/>
+  <path d="M119 55h30v16h-30zm63 0h30v16h-30z" fill="#343d40"/>
+  <rect x="108" y="91" width="104" height="43" rx="6" fill="#dfe8df"/>
+  <path d="M128 113h19m11 0h19" stroke="#4b8a64" stroke-width="7" stroke-linecap="round"/>
+  <text x="160" y="189" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#26343b">SYNTHETIC EXAMPLE</text>
+</svg>

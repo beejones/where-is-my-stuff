@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Tire pressure gauge illustration</title>
+  <rect width="320" height="200" rx="18" fill="#eef2f3"/>
+  <rect x="96" y="45" width="128" height="92" rx="17" fill="#45565e"/>
+  <rect x="116" y="63" width="88" height="44" rx="7" fill="#cce4d0"/>
+  <text x="160" y="93" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#284438">2.4</text>
+  <path d="M151 137v24h18v-24m0 16h37" fill="none" stroke="#45565e" stroke-width="9" stroke-linecap="round"/>
+  <text x="160" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#26343b">SYNTHETIC EXAMPLE</text>
+</svg>
