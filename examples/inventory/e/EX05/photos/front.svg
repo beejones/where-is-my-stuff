@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Cordless drill illustration</title>
+  <rect width="320" height="200" rx="18" fill="#f1f2eb"/>
+  <path d="M77 81h132v61H77z" rx="10" fill="#4f8d68"/>
+  <path d="M209 98h46v26h-46z" fill="#667378"/>
+  <path d="M112 142h54l-9 37h-41z" fill="#303a3d"/>
+  <path d="M94 93h30v35H94z" fill="#d7e3dc"/>
+  <circle cx="267" cy="111" r="6" fill="#b7c3c4"/>
+  <text x="160" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#26343b">SYNTHETIC EXAMPLE</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Torque wrench illustration</title>
+  <rect width="320" height="200" rx="18" fill="#f1f2eb"/>
+  <path d="M75 132 191 64l19 32-116 68z" fill="#72828a"/>
+  <path d="m184 60 41-24 23 38-41 24z" fill="#42545b"/>
+  <circle cx="92" cy="151" r="16" fill="#3b474b"/>
+  <path d="m124 117 15 24m17-43 15 24m18-43 15 24" stroke="#d7dfdc" stroke-width="5"/>
+  <text x="160" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#26343b">SYNTHETIC EXAMPLE</text>
+</svg>
